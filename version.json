@@ -5,7 +5,7 @@
   "bypassKeyHash": "c7f31c9fb04baaeb0ee6dd87170be6e15eb2f6eb851001f00e903a46f70e4c94",
   "schedule": {
     "enabled": true,
-    "openFrom": "Sat 08:00",
-    "closeAt": "Tue 13:00"
+    "openFrom": "Sat 11:00",
+    "closeAt": "Monday 11:00"
   }
 }
