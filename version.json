@@ -6,6 +6,6 @@
   "schedule": {
     "enabled": true,
     "openFrom": "Sat 11:00",
-    "closeAt": "Monday 11:00"
+    "closeAt": "Wed 11:00"
   }
 }
