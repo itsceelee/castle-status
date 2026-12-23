@@ -1,10 +1,10 @@
 {
   "requiredVersion": "0.0.20b",
-  "serversClosed": false,
+  "serversClosed": true,
   "closedMessage": "",
   "bypassKeyHash": "c7f31c9fb04baaeb0ee6dd87170be6e15eb2f6eb851001f00e903a46f70e4c94",
   "schedule": {
-    "enabled": true,
+    "enabled": false,
     "openFrom": "Sat 11:00",
     "closeAt": "Wed 11:00"
   }
